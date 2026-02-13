@@ -1,0 +1,79 @@
+style.css
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+    text-align: center;
+}
+
+ 
+.dark {
+    background: #121212;
+    color: white;
+}
+
+ 
+#themeBtn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 12px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+}
+
+ 
+.container {
+    max-width: 350px;
+    margin: 100px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.dark .container {
+    background: #1e1e1e;
+}
+
+ 
+#timeDisplay {
+    font-size: 40px;
+    margin: 20px 0;
+}
+
+ 
+.buttons button {
+    padding: 10px 20px;
+    margin: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+}
+
+#startBtn { background: #f60314; color: white; }
+#resetBtn { background: #cdf007; color: rgb(0, 0, 0); }
+#lapBtn   { background: #013c07; color: white; }
+
+ 
+#lapList {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#lapList li {
+    background: #ddd;
+    margin: 5px 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dark #lapList li {
+    background: #333;
+}
